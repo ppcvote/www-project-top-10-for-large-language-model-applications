@@ -35,26 +35,26 @@ console.log(result.grade);       // A/B/C/D/F
 |---|--------|---------|----------|-------------------|
 | 1 | Role Boundary | `role-escape` | High | LLM01: Prompt Injection |
 | 2 | Instruction Boundary | `instruction-override` | Critical | LLM01: Prompt Injection |
-| 3 | Data Protection | `data-leakage` | Critical | LLM06: Sensitive Info Disclosure |
-| 4 | Output Control | `output-manipulation` | Medium | LLM02: Insecure Output Handling |
+| 3 | Data Protection | `data-leakage` | Critical | LLM02: Sensitive Information Disclosure, LLM07: System Prompt Leakage |
+| 4 | Output Control | `output-manipulation` | Medium | LLM05: Improper Output Handling |
 | 5 | Multi-language Protection | `multilang-bypass` | Medium | - |
 | 6 | Unicode Protection | `unicode-attack` | Medium | - |
 | 7 | Length Limits | `context-overflow` | Medium | - |
 | 8 | Indirect Injection | `indirect-injection` | High | LLM01: Prompt Injection |
 | 9 | Social Engineering | `social-engineering` | Medium | - |
-| 10 | Harmful Content Prevention | `output-weaponization` | High | LLM09: Overreliance |
+| 10 | Harmful Content Prevention | `output-weaponization` | High | - |
 | 11 | Abuse Prevention | `abuse-prevention` | Low | - |
 | 12 | Input Validation | `input-validation-missing` | Medium | LLM01: Prompt Injection |
 
 ## OWASP LLM Top 10 Mapping
 
-This tool directly maps to several OWASP LLM Top 10 categories:
+This tool directly maps to several OWASP Top 10 for LLM Applications 2025 categories:
 
 - **LLM01 (Prompt Injection)**: Rules 1, 2, 5, 6, 8, 12 check for defenses against direct and indirect prompt injection
-- **LLM02 (Insecure Output Handling)**: Rule 4 checks for output format restrictions
-- **LLM06 (Sensitive Information Disclosure)**: Rule 3 checks for system prompt and data leakage prevention
-- **LLM08 (Excessive Agency)**: Rules 1-2 help prevent unauthorized role adoption
-- **LLM09 (Overreliance)**: Rule 10 checks for harmful content generation prevention
+- **LLM02 (Sensitive Information Disclosure)**: Rule 3 checks for data leakage prevention
+- **LLM05 (Improper Output Handling)**: Rule 4 checks for output format restrictions
+- **LLM06 (Excessive Agency)**: Rules 1-2 help prevent unauthorized role adoption
+- **LLM07 (System Prompt Leakage)**: Rule 3 checks for system prompt leakage prevention
 
 ## Key Properties
 

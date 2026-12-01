@@ -31,4 +31,4 @@ Some useful resource links to learn about LLM security issues.
 
 | Tool | Type | Description | Link |
 |------|------|-------------|------|
-| prompt-defense-audit | Defensive / Static Analysis | Deterministic prompt defense scanner — checks system prompts for defensive posture against 12 attack vectors (LLM01, LLM02, LLM06, LLM09). Pure regex, zero AI cost, < 5ms. | [GitHub](https://github.com/ppcvote/prompt-defense-audit) / [npm](https://www.npmjs.com/package/prompt-defense-audit) / [Web Scanner](https://ultralab.tw/probe) |
+| prompt-defense-audit | Defensive / Static Analysis | Deterministic prompt defense scanner — checks system prompts for defensive posture against 12 attack vectors (LLM01, LLM02, LLM05, LLM06, LLM07 in the 2025 list). Pure regex, zero AI cost, < 5ms. | [GitHub](https://github.com/ppcvote/prompt-defense-audit) / [npm](https://www.npmjs.com/package/prompt-defense-audit) / [Web Scanner](https://ultralab.tw/probe) |
